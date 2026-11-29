@@ -44,12 +44,12 @@ export function applyShot(game, name) {
   }
 
   if (name === 'fight') {
-    // Mid-exchange: Ember's kick is out, Glace is guarding, health traded.
+    // Mid-exchange: Ember's kick is out, Glace takes a clean kick, health traded.
     game.phase = 'fight';
     game.round = 1;
     game.timer = 47;
     poseFighter(p1, 420, 78, 34, 'attack', 'kick', 10);
-    poseFighter(p2, 540, 86, 22, 'block');
+    poseFighter(p2, 540, 86, 22, 'hit');
     game.combat.texts = [{ x: 540, y: 300, value: '10', color: '#ffffff', life: 40 }];
     return;
   }
@@ -57,9 +57,9 @@ export function applyShot(game, name) {
   if (name === 'special') {
     // Both specials in the air at once, meters just spent.
     game.phase = 'fight';
-    game.round = 2;
+    game.round = 1;
     game.timer = 33;
-    p1.roundsWon = 1;
+    p1.roundsWon = 0;
     p2.roundsWon = 0;
     poseFighter(p1, 300, 64, 12, 'attack', 'special', 20);
     p1.isSpecial = true;

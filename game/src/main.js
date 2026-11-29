@@ -72,7 +72,7 @@ function endRound(winnerIndex, reason) {
   game.bannerText = reason === 'ko' ? 'K.O.!' : 'DRAW';
   game.bannerSub = reason === 'ko'
     ? `${winner.def.name} takes Round ${game.round}`
-    : 'Time up — replay the round';
+    : 'Draw — no round awarded';
   if (reason === 'ko') {
     winner.roundsWon += 1;
     audio.ko();

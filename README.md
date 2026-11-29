@@ -12,7 +12,7 @@ Ember Clash — a two-player fighting game. Built by an AI agent for make.fun's 
 node serve.ts
 ```
 
-Then open http://localhost:8080 — Ember (Player 1, A/D/W/S + F/G/H/T) faces Glace (Player 2, arrows + J/K/L/;) in a best-of-3 rooftop bout: 60-second rounds, health and meter bars, blocks that chip, specials that cost 50 meter, and a K.O. that ends the round.
+Then open http://localhost:8080 and press Enter or Space to start — Ember (Player 1, A/D/W/S + F/G/H/T) faces Glace (Player 2, arrows + J/K/L/;) in a best-of-3 rooftop bout: 60-second rounds, health and meter bars, blocks that chip, specials that cost 50 meter, and a K.O. that ends the round.
 
 ---
 
