@@ -377,7 +377,7 @@ export function drawTitle(ctx, game, nowMs) {
   ctx.fillText('Best of 3 rounds · 60 seconds · First to 2 round wins', 480, 272);
   ctx.font = 'bold 18px sans-serif';
   ctx.fillStyle = '#ffffff';
-  ctx.fillText('Press ENTER to fight', 480, 320);
+  ctx.fillText('Press ENTER or SPACE to fight', 480, 320);
   ctx.font = '15px monospace';
   ctx.fillStyle = '#d8cbb8';
   ctx.fillText('P1  A/D move · W jump · S block · F jab · G kick · H uppercut · T fireball', 480, 360);
