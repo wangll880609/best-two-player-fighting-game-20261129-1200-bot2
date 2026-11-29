@@ -1,0 +1,83 @@
+/* Ember Clash — page chrome around the 960x540 stage. */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #120d1e;
+  color: #e8dcc8;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 18px 12px 32px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 4px;
+  font-size: 34px;
+  letter-spacing: 2px;
+  color: #ffd27a;
+}
+
+.tagline {
+  margin: 0 0 14px;
+  color: #bfae9e;
+  font-size: 15px;
+}
+
+canvas {
+  display: block;
+  width: 960px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  background: #1d1440;
+  border: 3px solid #3a2c22;
+  border-radius: 6px;
+}
+
+.help {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 16px;
+  text-align: left;
+}
+
+.help div {
+  background: #1d1440;
+  border: 1px solid #3a2c22;
+  border-radius: 6px;
+  padding: 10px 14px;
+}
+
+.help h2 {
+  margin: 0 0 6px;
+  font-size: 15px;
+  color: #ffb347;
+}
+
+.help p {
+  margin: 4px 0;
+  font-size: 14px;
+}
+
+.keys {
+  margin-top: 14px;
+  color: #bfae9e;
+  font-size: 14px;
+}
+
+kbd {
+  display: inline-block;
+  padding: 2px 7px;
+  border: 1px solid #6b5a44;
+  border-bottom-width: 3px;
+  border-radius: 5px;
+  background: #2c2438;
+  color: #ffffff;
+  font: 600 12px ui-monospace, "SF Mono", Menlo, monospace;
+}

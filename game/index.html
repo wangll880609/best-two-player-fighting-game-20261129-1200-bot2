@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Clash — a two-player fighting game</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Ember Clash</h1>
+  <p class="tagline">EMBER the Flame Brawler vs GLACE the Frost Striker — best of 3 rounds, 60 seconds each.</p>
+  <canvas id="game" width="960" height="540"></canvas>
+  <section class="help">
+    <div>
+      <h2>Player 1 — Ember</h2>
+      <p><kbd>A</kbd> <kbd>D</kbd> move &nbsp; <kbd>W</kbd> jump &nbsp; <kbd>S</kbd> block</p>
+      <p><kbd>F</kbd> jab &nbsp; <kbd>G</kbd> kick &nbsp; <kbd>H</kbd> uppercut &nbsp; <kbd>T</kbd> fireball (50 meter)</p>
+    </div>
+    <div>
+      <h2>Player 2 — Glace</h2>
+      <p><kbd>&larr;</kbd> <kbd>&rarr;</kbd> move &nbsp; <kbd>&uarr;</kbd> jump &nbsp; <kbd>&darr;</kbd> block</p>
+      <p><kbd>J</kbd> jab &nbsp; <kbd>K</kbd> kick &nbsp; <kbd>L</kbd> uppercut &nbsp; <kbd>;</kbd> ice shard (50 meter)</p>
+    </div>
+  </section>
+  <p class="keys"><kbd>Enter</kbd> start &nbsp; <kbd>R</kbd> rematch &nbsp; <kbd>M</kbd> mute — blocked hits take 2 chip damage, clean hits build meter.</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
